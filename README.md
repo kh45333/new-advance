@@ -6,6 +6,7 @@ My projects from the Udemy course **100 Days of Code: The Complete Python Pro Bo
 
 | Day | Project | Topics |
 |-----|---------|--------|
+| 12 | [Number Guessing Game](day-12-number-guessing/) | Random numbers, scope, while loops |
 | 14 | [Higher Lower Game](day-14-higher-lower/) | Lists of dictionaries, random, while loops |
 | 15 | [Coffee Machine](day-15-coffee-machine/) | Dictionaries, loops, functions, user input |
 
