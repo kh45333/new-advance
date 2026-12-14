@@ -2,6 +2,8 @@
 
 My projects from the Udemy course **100 Days of Code: The Complete Python Pro Bootcamp** by Dr. Angela Yu.
 
+> Projects are kept as I originally wrote them, to show my learning progress.
+
 ## Projects
 
 | Day | Project | Topics |
